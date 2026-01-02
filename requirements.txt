@@ -1,0 +1,12 @@
+Flask
+yt-dlp
+lrc-kit
+Pillow
+spotipy
+lrcdl
+faster-whisper
+opencc
+ffmpeg-python
+pychorus
+librosa
+scipy

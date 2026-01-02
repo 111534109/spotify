@@ -1,0 +1,17 @@
+# Ignore sensitive configuration files
+config.py
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore Virtual Environment
+venv/
+.env
+
+# Ignore large files and downloads
+ffmpeg.zip
+ffmpeg-master-latest-win64-gpl/
+downloads/
+.cache/
